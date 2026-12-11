@@ -18,4 +18,4 @@
 
 若需要实际上架，请在当次对话明确授权所操作的商品，并在浏览器中自行登录闲鱼。技能不会提供登录凭据，也不会将原始课件、账户资料或商品 ID 上传到此仓库。
 
-封面采用现代明亮的 Rubber-Hose 插画方向，可按当次需求调整；本流程不使用 Runway。Word/PDF/HTML 三文件套装的源件核对、四图、双网盘和时间轴见[讲义套装说明](references/lecture-bundle.md)与[套装记录模板](templates/lecture-bundle-ledger.csv)。普通批量任务仍使用[进度记录模板](templates/listing-ledger.csv)。上架后的数字交付文件需经 bdpan 技能上传并核验永久分享，再写入仅用户可访问的飞书台账；私密飞书文档链接只交付给用户，不发到群聊。具体规则见[上架技能](SKILL.md)及[上架后交付技能](goofish-post-publish-delivery/SKILL.md)。公开仓库不存放具体群名、飞书地址或商品数据。
+封面采用现代明亮的 Rubber-Hose 插画方向，可按当次需求调整；本流程不使用 Runway。Word/PDF/HTML 三文件套装的源件核对、四图、双网盘和时间轴见[讲义套装说明](references/lecture-bundle.md)与[套装记录模板](templates/lecture-bundle-ledger.csv)。普通批量任务仍使用[进度记录模板](templates/listing-ledger.csv)。上架后的数字交付文件需经 bdpan 技能上传并核验永久分享，再写入仅用户可访问的飞书台账；文档内每条实际商品链接和百度分享链接各附对应二维码并扫码核验。私密飞书文档链接只交付给用户，不发到群聊。具体规则见[上架技能](SKILL.md)及[上架后交付技能](goofish-post-publish-delivery/SKILL.md)。公开仓库不存放具体群名、飞书地址或商品数据。
